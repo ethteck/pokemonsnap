@@ -556,14 +556,14 @@ wheels = [
 
 [[package]]
 name = "spimdisasm"
-version = "1.42.4"
+version = "1.43.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "rabbitizer" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/7c/31/65d8d495cf76ab134641f5baa31b5b78b91753cd3bbbef92fd1116533fd9/spimdisasm-1.42.4.tar.gz", hash = "sha256:0a2c8db54615226288b7f6c86edcc844a654df96321572fa8b8e35667e1b903f", size = 110790, upload-time = "2026-08-06T12:12:29.659Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a6/67/191016064e96a208bb291e0f2f1789c9c788d1fc0bf38a9fb9f0d0cf18ff/spimdisasm-1.43.0.tar.gz", hash = "sha256:04ac6c741009e98e9d6c41ed366bb3d196d5bef596a93458c0365597080fe0f2", size = 111268, upload-time = "2026-11-30T22:38:32.872Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3f/c4/20a1e2966a536c3ab3882acec2c42a08c0f8a06c5ec906c51c886363c0bc/spimdisasm-1.42.4-py3-none-any.whl", hash = "sha256:816111a7d80a9037029a8fff0b12eec5a55358a52407f85498aa9b14e9e69a5f", size = 141215, upload-time = "2026-08-06T12:12:28.228Z" },
+    { url = "https://files.pythonhosted.org/packages/b5/d4/a5ed2a939f21eef765f7a138ff779605013718c27efa0ce0266b06ab5763/spimdisasm-1.43.0-py3-none-any.whl", hash = "sha256:770c6adcdc93e740cbd71482b52a3a47e6de4062ef7c4919e1cc3fdb13c23e11", size = 142128, upload-time = "2026-11-30T22:38:31.461Z" },
 ]
 
 [[package]]
